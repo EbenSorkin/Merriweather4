@@ -401,6 +401,10 @@ script cyrl;
 language MKD;
 lookup locl_cyrl_3 {
 	sub gje-cy by gje-cy.loclMKD;
+	sub ge-cy by ge-cy.loclMKD;
+	sub de-cy by de-cy.loclMKD;
+	sub pe-cy by pe-cy.loclMKD;
+	sub te-cy by te-cy.loclMKD;
 } locl_cyrl_3;
 
 script cyrl;
@@ -1969,6 +1973,10 @@ sub zedescender-cy.loclBSH by zedescender-cy.loclBSH.sc;
 sub esdescender-cy.loclBSH by esdescender-cy.loclBSH.sc;
 sub esdescender-cy.loclCHU by esdescender-cy.loclCHU.sc;
 sub gje-cy.loclMKD by gje-cy.loclMKD.sc;
+sub ge-cy.loclMKD by ge-cy.sc;
+sub de-cy.loclMKD by de-cy.sc;
+sub pe-cy.loclMKD by pe-cy.loclSRB.sc;
+sub te-cy.loclMKD by te-cy.sc;
 sub be-cy.loclSRB by be-cy.loclSRB.sc;
 sub ge-cy.loclSRB by ge-cy.loclSRB.sc;
 sub de-cy.loclSRB by de-cy.sc;
